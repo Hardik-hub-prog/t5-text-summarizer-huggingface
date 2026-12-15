@@ -27,7 +27,7 @@ This project brings together the full workflow from fine-tuning a pretrained Tra
 | Training and inference | Python, PyTorch |
 | Training environment | Google Colab |
 | Backend | FastAPI, Uvicorn |
-| Frontend | HTML, CSS |
+| Frontend | HTML, CSS, Java Script|
 
 ## Run locally
 
